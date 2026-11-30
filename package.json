@@ -1,0 +1,16 @@
+{
+  "name": "music-assistant-well-known",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "wrangler deploy --dry-run",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail music-assistant-well-known"
+  },
+  "devDependencies": {
+    "wrangler": "^4.169.1"
+  },
+  "engines": {
+    "node": ">=26"
+  }
+}

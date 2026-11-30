@@ -1,0 +1,10 @@
+{
+  "name": "music-assistant-well-known",
+  "main": "src/index.js",
+  "compatibility_date": "2026-11-01",
+  "account_id": "dc9f963dfa4a630ca83eda7ccd8f363d",
+  "workers_dev": false,
+  "routes": [
+    { "pattern": "music-assistant.io/.well-known/*", "zone_name": "music-assistant.io" }
+  ]
+}

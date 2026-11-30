@@ -1,0 +1,6 @@
+# pnpm reads build-script approval decisions from here.
+# esbuild and workerd ship native binaries that wrangler needs (bundling and
+# `wrangler dev`), so their install scripts are allowed.
+allowBuilds:
+  esbuild: true
+  workerd: true
